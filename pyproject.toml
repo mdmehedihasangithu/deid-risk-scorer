@@ -8,7 +8,7 @@ version = "0.0.1"
 description = "Scans a health dataset for the 18 HIPAA Safe Harbor identifiers and estimates re-identification risk with k-anonymity and l-diversity before it is shared."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 authors = [{ name = "Md Mehedi Hasan" }]
 keywords = ["de-identification", "HIPAA", "k-anonymity", "privacy risk"]
 dependencies = [

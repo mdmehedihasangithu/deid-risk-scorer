@@ -44,7 +44,7 @@ pip install -e .
 pytest
 ```
 
-Requires Python 3.11 or later. Named-entity recognition for names in free
+Requires Python 3.12 or later. Named-entity recognition for names in free
 text is optional and needs spaCy and an English model installed separately.
 
 ## Quick start (planned API for v0.1)
