@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "deid-risk-scorer: HIPAA Safe Harbor identifier scanning and re-identification risk"
+type: software
+license: Apache-2.0
+version: "0.0.1"
+abstract: "Scans a health dataset for the 18 HIPAA Safe Harbor identifiers and estimates re-identification risk with k-anonymity and l-diversity before it is shared."
+authors:
+  - family-names: "Hasan"
+    given-names: "Md Mehedi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
+repository-code: "https://github.com/mdmehedihasangithu/deid-risk-scorer"
+# doi: "10.5281/zenodo.XXXXXXX"   <- add after the first Zenodo release
+# date-released: "2027-MM-DD"     <- set at each release
+keywords:
+  - "de-identification"
+  - "HIPAA"
+  - "k-anonymity"
+  - "privacy risk"
+references:
+  - type: article
+    title: "Addressing privacy and ethical considerations in health information management systems (IMS)"
+    authors:
+      - family-names: "Rahman"
+        given-names: "M. A."
+      - family-names: "Jim"
+        given-names: "M. M. I."
+      - family-names: "Hasan"
+        given-names: "Md Mehedi"
+    journal: "International Journal of Health and Medical"
+    year: 2024
+    volume: "1"
+    issue: "2"
+    start: "1"
+    end: "13"
